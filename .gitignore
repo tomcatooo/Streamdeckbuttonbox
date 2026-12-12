@@ -2,3 +2,6 @@ node_modules/
 *.log
 .DS_Store
 Thumbs.db
+
+# F1 25 mod build output
+f1-25-qvfr/build/

@@ -1,0 +1,25 @@
+{
+  "settings": [
+    {
+      "type": "section",
+      "id": "status",
+      "label": "F1 25 mod status",
+      "help": "Stage 1 of the mod: it identifies F1 25 and logs what it sees. It doesn't draw quad views yet."
+    },
+    { "type": "text", "key": "build", "status": true, "text": "Waiting for the game to start" },
+    { "type": "text", "key": "session", "status": true, "text": "No VR session yet" },
+    {
+      "type": "section",
+      "id": "diagnostics",
+      "label": "Diagnostics",
+      "help": "What the mod writes to the game's Sim-QVFR log, for building the next stage."
+    },
+    {
+      "key": "log_frames",
+      "type": "toggle",
+      "label": "Log frame counts",
+      "help": "Writes a line every 900 frames with the frame count and rate.",
+      "default": true
+    }
+  ]
+}

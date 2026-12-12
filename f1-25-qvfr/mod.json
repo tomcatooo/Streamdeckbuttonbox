@@ -1,0 +1,22 @@
+{
+  "id": "f1-25-qvfr",
+  "name": "F1 25 quad views (community)",
+  "description": "Adds F1 25 to Sim-QVFR. Stage 1: identifies the game and logs how it reaches OpenXR. Leaves the game's rendering alone and changes no game files.",
+  "author": "Tom Robinson",
+  "version": "0.1.0",
+  "source": "https://github.com/tomcatooo/streamdeckbuttonbox/tree/claude/clever-euler-dqe35f/f1-25-qvfr",
+  "license": "MIT",
+  "dll": "sim-qvfr-f1-25-qvfr.dll",
+  "issues": { "repo": "tomcatooo/streamdeckbuttonbox", "template": "sqvfr-report.yml" },
+  "games": [{
+    "id": "f125",
+    "name": "F1 25",
+    "short": "F1 25",
+    "exe": "F1_25.exe",
+    "steamFolder": "F1 25",
+    "steamAppId": "3059520",
+    "accent": "#e10600",
+    "antiCheat": ["EAAntiCheat.GameService.exe"],
+    "features": {}
+  }]
+}
